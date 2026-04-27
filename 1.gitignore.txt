@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Data (чтобы не пушить свои личные записи)
+weather_data.json
+test_weather.json
+
+# IDE
+.vscode/
+.idea/
